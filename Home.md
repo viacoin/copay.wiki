@@ -1,4 +1,4 @@
-![](https://i.imgur.com/xkd3UCFl.png
+![](https://i.imgur.com/xkd3UCFl.png)
 
 ## Viacoin Copay
 
